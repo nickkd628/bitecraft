@@ -1,0 +1,1 @@
+export const SPOONACULAR_API_KEY = import.meta.env.VITE_SPOONACULAR_API_KEY;
